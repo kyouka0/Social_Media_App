@@ -1,0 +1,214 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "flutter_application_1",
+            "cwd": "flutter projects\\flutter_application_1",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_1 (profile mode)",
+            "cwd": "flutter projects\\flutter_application_1",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_1 (release mode)",
+            "cwd": "flutter projects\\flutter_application_1",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_11",
+            "cwd": "flutter projects\\flutter_application_11",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_11 (profile mode)",
+            "cwd": "flutter projects\\flutter_application_11",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_11 (release mode)",
+            "cwd": "flutter projects\\flutter_application_11",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_2",
+            "cwd": "flutter projects\\flutter_application_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_2 (profile mode)",
+            "cwd": "flutter projects\\flutter_application_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_2 (release mode)",
+            "cwd": "flutter projects\\flutter_application_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_3",
+            "cwd": "flutter projects\\flutter_application_3",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_3 (profile mode)",
+            "cwd": "flutter projects\\flutter_application_3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_3 (release mode)",
+            "cwd": "flutter projects\\flutter_application_3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "socialmedia-master",
+            "cwd": "flutter projects\\socialmedia-master",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "socialmedia-master (profile mode)",
+            "cwd": "flutter projects\\socialmedia-master",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "socialmedia-master (release mode)",
+            "cwd": "flutter projects\\socialmedia-master",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_1-main",
+            "cwd": "DONWLOAD\\flutter_application_1-main\\flutter_application_1-main",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_1-main (profile mode)",
+            "cwd": "DONWLOAD\\flutter_application_1-main\\flutter_application_1-main",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_1-main (release mode)",
+            "cwd": "DONWLOAD\\flutter_application_1-main\\flutter_application_1-main",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_1-main",
+            "cwd": "DONWLOAD\\flutter_application_1-main (1)\\flutter_application_1-main",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_1-main (profile mode)",
+            "cwd": "DONWLOAD\\flutter_application_1-main (1)\\flutter_application_1-main",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_1-main (release mode)",
+            "cwd": "DONWLOAD\\flutter_application_1-main (1)\\flutter_application_1-main",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter",
+            "cwd": "DONWLOAD\\flutter_windows_3.35.7-stable\\flutter",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "frontend",
+            "cwd": "DONWLOAD\\OKComputer_Continental Hotel App\\frontend",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "frontend (profile mode)",
+            "cwd": "DONWLOAD\\OKComputer_Continental Hotel App\\frontend",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "frontend (release mode)",
+            "cwd": "DONWLOAD\\OKComputer_Continental Hotel App\\frontend",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_4-main",
+            "cwd": "DONWLOAD\\Icons\\flutter_application_4-main\\flutter_application_4-main",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_4-main (profile mode)",
+            "cwd": "DONWLOAD\\Icons\\flutter_application_4-main\\flutter_application_4-main",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_4-main (release mode)",
+            "cwd": "DONWLOAD\\Icons\\flutter_application_4-main\\flutter_application_4-main",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "provider_flutter",
+            "cwd": "DONWLOAD\\provider\\provider\\provider_flutter",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "provider_flutter (profile mode)",
+            "cwd": "DONWLOAD\\provider\\provider\\provider_flutter",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "provider_flutter (release mode)",
+            "cwd": "DONWLOAD\\provider\\provider\\provider_flutter",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
